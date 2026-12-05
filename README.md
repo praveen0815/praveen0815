@@ -3,7 +3,7 @@
 ### AI SOFTWARE ENGINEER | GENERATIVE AI | LLMs | AI AGENTS
 
 \<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Beyond+Code+%E2%80%A2+Into+Intelligence.;Building+Intelligent+AI+Applications.;Exploring+LLMs+%26+Multi-Agent+Systems.;Engineering+Scalable+Backend+Solutions](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=20\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=700\&lines=Beyond+Code+%E2%80%A2+Into+Intelligence.;Building+Intelligent+AI+Applications.;Exploring+LLMs+%26+Multi-Agent+Systems.;Engineering+Scalable+Backend+Solutions)." />
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=00D9FF&center=true&vCenter=true&width=750&lines=Beyond+Code+%E2%80%A2+Into+Intelligence.;Building+Intelligent+AI+Applications.;Exploring+LLMs+%26+Multi-Agent+Systems.;Engineering+Scalable+Backend+Solutions](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=20\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=750\&lines=Beyond+Code+%E2%80%A2+Into+Intelligence.;Building+Intelligent+AI+Applications.;Exploring+LLMs+%26+Multi-Agent+Systems.;Engineering+Scalable+Backend+Solutions)." alt="Typing SVG" />
 \</p>
 
 ---
@@ -18,7 +18,7 @@ Aspiring **AI Software Engineer** passionate about building intelligent applicat
 - 🧠 Exploring intelligent automation and Conversational AI.
 - ☁️ Learning AWS cloud services and cloud-based application development.
 - 💻 Consistently improving problem-solving and software engineering skills.
-- 🎯 Focused on developing practical AI-powered software solutions.
+- 🎯 Focused on building practical AI-powered software solutions.
 
 ---
 
@@ -27,47 +27,75 @@ Aspiring **AI Software Engineer** passionate about building intelligent applicat
 ### 💻 Programming Languages
 
 \<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,c,java](https://skillicons.dev/icons?i=python,c,java)" />
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,c,java](https://skillicons.dev/icons?i=python,c,java)" alt="Programming Languages" />
 \</p>
 
 ### 🤖 AI & Generative AI
 
 \<p>
-&#x20; \<img src="[https://img.shields.io/badge/Generative%20AI-412991?style=for-the-badge&logo=openai&logoColor=white](https://img.shields.io/badge/Generative%20AI-412991?style=for-the-badge\&logo=openai\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge\&logo=langchain\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/AWS%20Bedrock-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white](https://img.shields.io/badge/AWS%20Bedrock-FF9900?style=for-the-badge\&logo=amazonaws\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Claude%20AI-D97757?style=for-the-badge&logo=anthropic&logoColor=white](https://img.shields.io/badge/Claude%20AI-D97757?style=for-the-badge\&logo=anthropic\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/RAG-0A66C2?style=for-the-badge](https://img.shields.io/badge/RAG-0A66C2?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/AI%20Agents-6A5ACD?style=for-the-badge](https://img.shields.io/badge/AI%20Agents-6A5ACD?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Generative%20AI-412991?style=for-the-badge&logo=openai&logoColor=white](https://img.shields.io/badge/Generative%20AI-412991?style=for-the-badge\&logo=openai\&logoColor=white)" alt="Generative AI" />
+&#x20; \<img src="[https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge\&logo=langchain\&logoColor=white)" alt="LangChain" />
+&#x20; \<img src="[https://img.shields.io/badge/AWS%20Bedrock-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white](https://img.shields.io/badge/AWS%20Bedrock-FF9900?style=for-the-badge\&logo=amazonaws\&logoColor=white)" alt="AWS Bedrock" />
+&#x20; \<img src="[https://img.shields.io/badge/Claude%20AI-D97757?style=for-the-badge&logo=anthropic&logoColor=white](https://img.shields.io/badge/Claude%20AI-D97757?style=for-the-badge\&logo=anthropic\&logoColor=white)" alt="Claude AI" />
+&#x20; \<img src="[https://img.shields.io/badge/RAG-0A66C2?style=for-the-badge](https://img.shields.io/badge/RAG-0A66C2?style=for-the-badge)" alt="RAG" />
+&#x20; \<img src="[https://img.shields.io/badge/AI%20Agents-6A5ACD?style=for-the-badge](https://img.shields.io/badge/AI%20Agents-6A5ACD?style=for-the-badge)" alt="AI Agents" />
 \</p>
 
 ### ⚙️ Backend & Databases
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=fastapi,flask,postgres,redis,sqlite](https://skillicons.dev/icons?i=fastapi,flask,postgres,redis,sqlite)" /> \</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=python,fastapi,flask,postgres,redis,sqlite](https://skillicons.dev/icons?i=python,fastapi,flask,postgres,redis,sqlite)" alt="Backend and Databases" /> \</p>
 
 ### ☁️ Cloud & DevOps
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=aws,docker,git,github,linux](https://skillicons.dev/icons?i=aws,docker,git,github,linux)" /> \</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=aws,docker,git,github,linux](https://skillicons.dev/icons?i=aws,docker,git,github,linux)" alt="Cloud and DevOps" />
+\</p>
 
-### 🔧 Tools & Technologies
+### 🔧 Development Tools
 
 \<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=vscode,postman,pycharm](https://skillicons.dev/icons?i=vscode,postman,pycharm)" />
+&#x20; \<img src="[https://skillicons.dev/icons?i=vscode,postman,pycharm](https://skillicons.dev/icons?i=vscode,postman,pycharm)" alt="Development Tools" />
+\</p>
+
+---
+
+## 💻 Featured Projects
+
+Building practical applications focused on AI engineering, intelligent automation, and backend development.
+
+- **InterviewIQ** – AI-powered interview preparation and evaluation platform.
+- **ScreenPilot** – Intelligent application focused on AI-assisted screening workflows.
+- **ProposalGenie** – AI-powered proposal generation application.
+- **TaskFlow AI** – Intelligent task management and workflow application.
+- **TripGenie** – AI-powered travel planning application.
+- **ReturnFlow** – Software solution for managing return workflows.
+
+Explore my repositories for implementation details, technologies, and project updates.
+
+\<p>
+&#x20; \<a href="[https://github.com/praveen0815?tab=repositories](https://github.com/praveen0815?tab=repositories)">
+&#x20;   \<img src="[https://img.shields.io/badge/Explore%20My%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Explore%20My%20Repositories-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub Repositories" />
+&#x20; \</a>
 \</p>
 
 ---
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=praveen0815&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=praveen0815\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" height="165" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=praveen0815&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=praveen0815\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" /> \</p>
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=praveen0815&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=praveen0815\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" height="165" alt="GitHub Statistics" />
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=praveen0815&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=praveen0815\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" alt="Most Used Languages" />
+\</p>
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=praveen0815&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=praveen0815\&theme=tokyonight\&hide_border=true)" /> \</p>
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=praveen0815&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=praveen0815\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak" />
+\</p>
 
 ---
 
 ## 🧩 Problem Solving
 
-Consistently practicing Data Structures and Algorithms to strengthen logical thinking and software engineering fundamentals.
+Consistently practicing Data Structures and Algorithms to strengthen logical thinking, analytical skills, and software engineering fundamentals.
 
 - 💡 300+ problems solved on LeetCode.
 - 🔥 250+ day problem-solving streak.
@@ -75,7 +103,7 @@ Consistently practicing Data Structures and Algorithms to strengthen logical thi
 
 \<p align="center">
 &#x20; \<a href="[https://leetcode.com/u/Praveen1508/](https://leetcode.com/u/Praveen1508/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LeetCode-Practice-orange?style=for-the-badge&logo=leetcode&logoColor=white](https://img.shields.io/badge/LeetCode-Practice-orange?style=for-the-badge\&logo=leetcode\&logoColor=white)" />
+&#x20;   \<img src="[https://img.shields.io/badge/LeetCode-View%20Profile-orange?style=for-the-badge&logo=leetcode&logoColor=white](https://img.shields.io/badge/LeetCode-View%20Profile-orange?style=for-the-badge\&logo=leetcode\&logoColor=white)" alt="LeetCode Profile" />
 &#x20; \</a>
 \</p>
 
@@ -95,13 +123,26 @@ Consistently practicing Data Structures and Algorithms to strengthen logical thi
 
 ## 🤝 Connect With Me
 
-\<p align="center">   \<a href="[https://www.linkedin.com/in/praveenkumar-r-740768305/](https://www.linkedin.com/in/praveenkumar-r-740768305/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" />   \</a>   \<a href="[https://github.com/praveen0815](https://github.com/praveen0815)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github)" />   \</a>   \<a href="[https://leetcode.com/u/Praveen1508/](https://leetcode.com/u/Praveen1508/)">     \<img src="[https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode](https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge\&logo=leetcode)" />   \</a> \</p>
+\<p align="center">
+&#x20; \<a href="[https://www.linkedin.com/in/praveenkumar-r-740768305/](https://www.linkedin.com/in/praveenkumar-r-740768305/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/praveen0815](https://github.com/praveen0815)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />
+&#x20; \</a>
+&#x20; \<a href="[https://leetcode.com/u/Praveen1508/](https://leetcode.com/u/Praveen1508/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" alt="LeetCode" />
+&#x20; \</a>
+\</p>
 
 ---
 
 \<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:164E63,100:06B6D4&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0F172A,50:164E63,100:06B6D4\&height=120\&section=footer)" />
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:164E63,100:06B6D4&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0F172A,50:164E63,100:06B6D4\&height=120\&section=footer)" width="100%" alt="Footer" />
 \</p>
 
 \<h3 align="center">⚡ Beyond Code • Into Intelligence.\</h3>
-\<p align="center">Building intelligent solutions, one project at a time.\</p>
+
+\<p align="center">
+&#x20; Building intelligent solutions, one project at a time.
+\</p>
