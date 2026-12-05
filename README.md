@@ -6,7 +6,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=8B5CF6&width=700&lines=Engineering+Intelligent+AI+Applications;Building+LLM+Powered+Solutions;Exploring+Agentic+AI+%26+LangGraph;Designing+Scalable+Backend+Systems" alt="Typing SVG"/>
 </p>
 
-**Engineering Intelligence. Building What's Next.**
+**Think Beyond. Building What's Next.**
 
 Aspiring AI Software Engineer passionate about building intelligent and scalable applications using Generative AI, Large Language Models, Agentic Workflows, and Backend Engineering.
 
@@ -129,9 +129,3 @@ Consistently strengthening Data Structures, Algorithms, and problem-solving skil
 </p>
 
 ---
-
-<p align="center">
-  <b>Engineering Intelligence. Building What's Next.</b>
-  <br/>
-  <sub>Driven by curiosity. Powered by code. Focused on impact.</sub>
-</p>
