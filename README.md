@@ -107,22 +107,6 @@ Consistently strengthening Data Structures, Algorithms, and problem-solving skil
 
 ---
 
-## 🌱 CURRENT LEARNING FOCUS
-
-- Machine Learning Fundamentals
-- Deep Learning & Neural Networks
-- TensorFlow & PyTorch
-- Advanced LLM Application Development
-- LangGraph & Multi-Agent Architectures
-- Retrieval-Augmented Generation (RAG)
-- System Design & Distributed Architecture
-- Redis, Caching & Asynchronous Processing
-- AWS Cloud Services
-- Scalable Backend Engineering
-- AI Application Architecture
-
----
-
 ## 🤝 CONNECT WITH ME
 
 <p align="left">
