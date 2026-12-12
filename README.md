@@ -3,7 +3,7 @@
 ### AI SOFTWARE ENGINEER | GENERATIVE AI | MACHINE LEARNING | LLMs | BACKEND ENGINEERING
 
 <p align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=8B5CF6&width=800&lines=Engineering+Intelligent+AI+Applications;Building+LLM+Powered+Solutions;Exploring+Machine+Learning+%26+Deep+Learning;Developing+Agentic+AI+with+LangGraph;Designing+Scalable+Backend+Systems" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=8B5CF6&width=750&lines=Engineering+Intelligent+AI+Applications;Building+LLM+Powered+Solutions;Exploring+Machine+Learning+%26+Deep+Learning;Developing+Agentic+AI+with+LangGraph;Designing+Scalable+Backend+Systems" alt="Typing SVG"/>
 </p>
 
 **Think Beyond. Building What's Next.**
@@ -30,36 +30,115 @@ Aspiring AI Software Engineer passionate about building intelligent and scalable
 ### 💻 Programming Languages
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,javascript,postgres" height="45" alt="Programming languages"/>
-  <img src="https://img.shields.io/badge/SQL-111827?style=for-the-badge&logo=databricks&logoColor=4479A1" height="28" alt="SQL"/>
+  <img src="https://img.shields.io/badge/Python-111827?style=for-the-badge&logo=python&logoColor=A78BFA"/>
+  <img src="https://img.shields.io/badge/SQL-111827?style=for-the-badge&logo=postgresql&logoColor=A78BFA"/>
+  <img src="https://img.shields.io/badge/JavaScript-111827?style=for-the-badge&logo=javascript&logoColor=A78BFA"/>
 </p>
 
-### 🤖 Artificial Intelligence & Generative AI
+### 🤖 Artificial Intelligence, Machine Learning & Deep Learning
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=opencv" height="45" alt="OpenCV"/>
-  <img src="https://img.shields.io/badge/OpenAI-111827?style=for-the-badge&logo=openai&logoColor=FFFFFF" alt="OpenAI"/>
-  <img src="https://img.shields.io/badge/Anthropic-111827?style=for-the-badge&logo=anthropic&logoColor=D4A574" alt="Anthropic"/>
-  <img src="https://img.shields.io/badge/LangChain-111827?style=for-the-badge&logo=langchain&logoColor=1C8D73" alt="LangChain"/>
-  <img src="https://img.shields.io/badge/LangGraph-111827?style=for-the-badge&logo=langgraph&logoColor=8B5CF6" alt="LangGraph"/>
-  <img src="https://img.shields.io/badge/Hugging_Face-111827?style=for-the-badge&logo=huggingface&logoColor=FFD21E" alt="Hugging Face"/>
-  <img src="https://img.shields.io/badge/Google_Gemini-111827?style=for-the-badge&logo=googlegemini&logoColor=8E75B2" alt="Gemini"/>
-  <img src="https://img.shields.io/badge/RAG-111827?style=for-the-badge&logoColor=8B5CF6" alt="RAG"/>
-  <img src="https://img.shields.io/badge/AI_Agents-111827?style=for-the-badge&logoColor=8B5CF6" alt="AI Agents"/>
-</p>
-
-### 🧠 Machine Learning & Deep Learning
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn" height="45" alt="TensorFlow, PyTorch, Scikit-learn"/>
-  <img src="https://img.shields.io/badge/NumPy-111827?style=for-the-badge&logo=numpy&logoColor=4DABCF" alt="NumPy"/>
-  <img src="https://img.shields.io/badge/Pandas-111827?style=for-the-badge&logo=pandas&logoColor=E70488" alt="Pandas"/>
-  <img src="https://img.shields.io/badge/Keras-111827?style=for-the-badge&logo=keras&logoColor=D00000" alt="Keras"/>
-  <img src="https://img.shields.io/badge/Neural_Networks-111827?style=for-the-badge&logoColor=8B5CF6" alt="Neural Networks"/>
+  <img src="https://img.shields.io/badge/Generative_AI-111827?style=for-the-badge&logo=openai&logoColor=8B5CF6"/>
+  <img src="https://img.shields.io/badge/Machine_Learning-111827?style=for-the-badge&logo=scikitlearn&logoColor=8B5CF6"/>
+  <img src="https://img.shields.io/badge/Deep_Learning-111827?style=for-the-badge&logoColor=8B5CF6"/>
+  <img src="https://img.shields.io/badge/Neural_Networks-111827?style=for-the-badge&logoColor=8B5CF6"/>
+  <img src="https://img.shields.io/badge/TensorFlow-111827?style=for-the-badge&logo=tensorflow&logoColor=FF9A00"/>
+  <img src="https://img.shields.io/badge/PyTorch-111827?style=for-the-badge&logo=pytorch&logoColor=EE4C2C"/>
+  <img src="https://img.shields.io/badge/LLMs-111827?style=for-the-badge&logoColor=8B5CF6"/>
+  <img src="https://img.shields.io/badge/LangChain-111827?style=for-the-badge&logo=chainlink&logoColor=8B5CF6"/>
+  <img src="https://img.shields.io/badge/LangGraph-111827?style=for-the-badge&logoColor=8B5CF6"/>
+  <img src="https://img.shields.io/badge/RAG-111827?style=for-the-badge&logoColor=8B5CF6"/>
+  <img src="https://img.shields.io/badge/AI_Agents-111827?style=for-the-badge&logoColor=8B5CF6"/>
+  <img src="https://img.shields.io/badge/Prompt_Engineering-111827?style=for-the-badge&logoColor=8B5CF6"/>
 </p>
 
 ### ⚙️ Backend Engineering & Databases
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=fastapi,flask,django,postgres,redis,mysql,sqlite" height="45" alt="Backend and databases"/>
-  <img src="https://img
+  <img src="https://img.shields.io/badge/FastAPI-111827?style=for-the-badge&logo=fastapi&logoColor=10B981"/>
+  <img src="https://img.shields.io/badge/REST_APIs-111827?style=for-the-badge&logoColor=10B981"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-111827?style=for-the-badge&logo=postgresql&logoColor=10B981"/>
+  <img src="https://img.shields.io/badge/Redis-111827?style=for-the-badge&logo=redis&logoColor=10B981"/>
+  <img src="https://img.shields.io/badge/SQLAlchemy-111827?style=for-the-badge&logo=sqlalchemy&logoColor=10B981"/>
+  <img src="https://img.shields.io/badge/Database_Design-111827?style=for-the-badge&logoColor=10B981"/>
+</p>
+
+### 🏗️ System Design & Software Architecture
+
+<p align="left">
+  <img src="https://img.shields.io/badge/System_Design-111827?style=for-the-badge&logoColor=A78BFA"/>
+  <img src="https://img.shields.io/badge/Software_Architecture-111827?style=for-the-badge&logoColor=A78BFA"/>
+  <img src="https://img.shields.io/badge/Distributed_Systems-111827?style=for-the-badge&logoColor=A78BFA"/>
+  <img src="https://img.shields.io/badge/Microservices-111827?style=for-the-badge&logoColor=A78BFA"/>
+  <img src="https://img.shields.io/badge/Scalable_Architecture-111827?style=for-the-badge&logoColor=A78BFA"/>
+  <img src="https://img.shields.io/badge/Caching-111827?style=for-the-badge&logo=redis&logoColor=A78BFA"/>
+</p>
+
+### ☁️ Cloud, DevOps & Developer Tools
+
+<p align="left">
+  <img src="https://img.shields.io/badge/AWS-111827?style=for-the-badge&logo=amazonwebservices&logoColor=F59E0B"/>
+  <img src="https://img.shields.io/badge/Docker-111827?style=for-the-badge&logo=docker&logoColor=F59E0B"/>
+  <img src="https://img.shields.io/badge/Git-111827?style=for-the-badge&logo=git&logoColor=F59E0B"/>
+  <img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=F59E0B"/>
+  <img src="https://img.shields.io/badge/Postman-111827?style=for-the-badge&logo=postman&logoColor=F59E0B"/>
+</p>
+
+---
+
+## 📊 GITHUB ANALYTICS
+
+<p align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=praveen0815&show_icons=true&hide_border=true&bg_color=111827&title_color=8B5CF6&icon_color=10B981&text_color=E5E7EB"/>
+  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=praveen0815&theme=dark&hide_border=true&background=111827&ring=8B5CF6&fire=10B981&currStreakLabel=8B5CF6"/>
+</p>
+
+---
+
+## 🧩 PROBLEM SOLVING
+
+<p align="left">
+  <a href="https://leetcode.com/u/Praveen1508/">
+    <img src="https://img.shields.io/badge/LeetCode-500%2B_Problems-111827?style=for-the-badge&logo=leetcode&logoColor=F59E0B"/>
+  </a>
+</p>
+
+Consistently strengthening Data Structures, Algorithms, and problem-solving skills.
+
+---
+
+## 🌱 CURRENT LEARNING FOCUS
+
+- Machine Learning Fundamentals
+- Deep Learning & Neural Networks
+- TensorFlow & PyTorch
+- Advanced LLM Application Development
+- LangGraph & Multi-Agent Architectures
+- Retrieval-Augmented Generation (RAG)
+- System Design & Distributed Architecture
+- Redis, Caching & Asynchronous Processing
+- AWS Cloud Services
+- Scalable Backend Engineering
+- AI Application Architecture
+
+---
+
+## 🤝 CONNECT WITH ME
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/praveenkumar-r-740768305/">
+    <img src="https://img.shields.io/badge/LinkedIn-Professional_Profile-111827?style=for-the-badge&logo=linkedin&logoColor=8B5CF6"/>
+  </a>
+  <a href="https://github.com/praveen0815">
+    <img src="https://img.shields.io/badge/GitHub-Follow-111827?style=for-the-badge&logo=github&logoColor=8B5CF6"/>
+  </a>
+  <a href="https://leetcode.com/u/Praveen1508/">
+    <img src="https://img.shields.io/badge/LeetCode-Profile-111827?style=for-the-badge&logo=leetcode&logoColor=F59E0B"/>
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <i>Building Intelligent Systems. Engineering What's Next.</i>
+</p>
