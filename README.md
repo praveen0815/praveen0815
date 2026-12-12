@@ -1,23 +1,24 @@
 # PRAVEEN KUMAR
 
-### AI SOFTWARE ENGINEER | GENERATIVE AI | LLMs | BACKEND ENGINEERING
+### AI SOFTWARE ENGINEER | GENERATIVE AI | MACHINE LEARNING | LLMs | BACKEND ENGINEERING
 
 <p align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=8B5CF6&width=700&lines=Engineering+Intelligent+AI+Applications;Building+LLM+Powered+Solutions;Exploring+Agentic+AI+%26+LangGraph;Designing+Scalable+Backend+Systems" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=8B5CF6&width=750&lines=Engineering+Intelligent+AI+Applications;Building+LLM+Powered+Solutions;Exploring+Machine+Learning+%26+Deep+Learning;Developing+Agentic+AI+with+LangGraph;Designing+Scalable+Backend+Systems" alt="Typing SVG"/>
 </p>
 
 **Think Beyond. Building What's Next.**
 
-Aspiring AI Software Engineer passionate about building intelligent and scalable applications using Generative AI, Large Language Models, Agentic Workflows, and Backend Engineering.
+Aspiring AI Software Engineer passionate about building intelligent and scalable applications using Machine Learning, Deep Learning, Generative AI, Large Language Models, Agentic Workflows, and Backend Engineering.
 
 ---
 
 ## 👨‍💻 ABOUT ME
 
 - 🎓 Final Year Engineering Student at Bannari Amman Institute of Technology.
-- 🤖 Exploring Generative AI, LLMs, RAG, and Agentic AI.
-- ⚙️ Developing backend applications using Python and FastAPI.
+- 🤖 Exploring Machine Learning, Deep Learning, Generative AI, and LLMs.
 - 🧠 Building intelligent workflows using LangChain and LangGraph.
+- ⚙️ Developing backend applications using Python and FastAPI.
+- 🔍 Exploring Retrieval-Augmented Generation (RAG) and AI Agents.
 - 🏗️ Exploring System Design, distributed systems, and scalable architectures.
 - ☁️ Learning AWS and cloud-native application development.
 - 💡 Passionate about transforming ideas into practical software solutions.
@@ -34,10 +35,15 @@ Aspiring AI Software Engineer passionate about building intelligent and scalable
   <img src="https://img.shields.io/badge/JavaScript-111827?style=for-the-badge&logo=javascript&logoColor=A78BFA"/>
 </p>
 
-### 🤖 Artificial Intelligence & Generative AI
+### 🤖 Artificial Intelligence, Machine Learning & Deep Learning
 
 <p align="left">
   <img src="https://img.shields.io/badge/Generative_AI-111827?style=for-the-badge&logo=openai&logoColor=8B5CF6"/>
+  <img src="https://img.shields.io/badge/Machine_Learning-111827?style=for-the-badge&logo=scikitlearn&logoColor=8B5CF6"/>
+  <img src="https://img.shields.io/badge/Deep_Learning-111827?style=for-the-badge&logoColor=8B5CF6"/>
+  <img src="https://img.shields.io/badge/Neural_Networks-111827?style=for-the-badge&logoColor=8B5CF6"/>
+  <img src="https://img.shields.io/badge/TensorFlow-111827?style=for-the-badge&logo=tensorflow&logoColor=FF9A00"/>
+  <img src="https://img.shields.io/badge/PyTorch-111827?style=for-the-badge&logo=pytorch&logoColor=EE4C2C"/>
   <img src="https://img.shields.io/badge/LLMs-111827?style=for-the-badge&logoColor=8B5CF6"/>
   <img src="https://img.shields.io/badge/LangChain-111827?style=for-the-badge&logo=chainlink&logoColor=8B5CF6"/>
   <img src="https://img.shields.io/badge/LangGraph-111827?style=for-the-badge&logoColor=8B5CF6"/>
@@ -103,6 +109,9 @@ Consistently strengthening Data Structures, Algorithms, and problem-solving skil
 
 ## 🌱 CURRENT LEARNING FOCUS
 
+- Machine Learning Fundamentals
+- Deep Learning & Neural Networks
+- TensorFlow & PyTorch
 - Advanced LLM Application Development
 - LangGraph & Multi-Agent Architectures
 - Retrieval-Augmented Generation (RAG)
@@ -129,3 +138,7 @@ Consistently strengthening Data Structures, Algorithms, and problem-solving skil
 </p>
 
 ---
+
+<p align="center">
+  <i>Building Intelligent Systems. Engineering What's Next.</i>
+</p>
