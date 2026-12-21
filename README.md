@@ -4,6 +4,14 @@
 <!-- Original README + Premium Developer Banner     -->
 <!-- ============================================== -->
 
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050505,35:170505,70:450A0A,100:991B1B&height=190&section=header&text=PRAVEENKUMAR&fontSize=52&fontColor=FFFFFF&fontAlignY=42&desc=AI%20SOFTWARE%20ENGINEER%20%7C%20GENERATIVE%20AI%20%7C%20MACHINE%20LEARNING&descSize=13&descAlignY=68&animation=fadeIn" width="100%" alt="Developer Banner"/>
+
+</div>
+
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:050505,50:450A0A,100:991B1B&height=190&section=header&text=PRAVEENKUMAR&fontSize=52&fontColor=FFFFFF&fontAlignY=40&desc=AI%20SOFTWARE%20ENGINEER%20%7C%20GENERATIVE%20AI%20%7C%20LLMs&descSize=14&descAlignY=67&animation=fadeIn" width="100%" alt="Praveenkumar Developer Banner"/>
