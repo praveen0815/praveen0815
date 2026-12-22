@@ -12,7 +12,7 @@
 
 </div>
 
-### <span style="color:#DC3545;">AI SOFTWARE ENGINEER | GENERATIVE AI | MACHINE LEARNING | LLMs | BACKEND ENGINEERING</span>
+### <span style="color:#DC3545;"> AWS | MACHINE LEARNING DEEP LEARNING | LLMs | BACKEND ENGINEERING </span>
 
 **Think Beyond. Building What's Next.**
 ---
