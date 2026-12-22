@@ -12,7 +12,7 @@
 
 </div>
 
-### <span style="color:#DC3545;"> AWS | MACHINE LEARNING DEEP LEARNING | LLMs | BACKEND ENGINEERING </span>
+Building Intelligent with LLMs,AI-powered backend systems, conversational AI and intelligent enterprise applications.
 
 **Think Beyond. Building What's Next.**
 ---
