@@ -4,26 +4,17 @@
 <!-- Theme: Black | Deep Burgundy | Crimson | Red Glow      -->
 <!-- ===================================================== -->
 
-<div align="center">
+ <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:030303,25:120303,50:300606,75:650D16,100:991B2B&height=200&section=header&text=PRAVEENKUMAR&fontSize=52&fontColor=FFFFFF&fontAlignY=40&desc=AI%20SOFTWARE%20ENGINEER%20%7C%20GENERATIVE%20AI%20%7C%20MACHINE%20LEARNING&descSize=13&descAlignY=68&animation=fadeIn" width="100%" alt="Praveenkumar Banner"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:030303,25:120303,50:300606,75:650D16,100:991B2B&height=200&section=header&text=PRAVEENKUMAR&fontSize=52&fontColor=FFFFFF&fontAlignY=40&desc=ARTIFICIAL%20INTELLIGENCE%20%7C%20GENERATIVE%20AI%20%7C%20AI%20AGENTS&descSize=15&descAlignY=68&animation=fadeIn" width="100%" alt="Praveenkumar Banner"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=FF4D5A&center=true&vCenter=true&width=850&lines=Engineering+Intelligent+AI+Applications;Building+LLM+Powered+Solutions;Exploring+Machine+Learning+%26+Deep+Learning;Developing+Agentic+AI+with+LangGraph;Designing+Scalable+Backend+Systems" alt="Typing SVG"/>
 
 </div>
 
-# PRAVEENKUMAR
-
 ### <span style="color:#DC3545;">AI SOFTWARE ENGINEER | GENERATIVE AI | MACHINE LEARNING | LLMs | BACKEND ENGINEERING</span>
 
-<p align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=F87171&width=800&lines=Engineering+Intelligent+AI+Applications;Building+LLM+Powered+Solutions;Exploring+Machine+Learning+%26+Deep+Learning;Developing+Agentic+AI+with+LangGraph;Designing+Scalable+Backend+Systems" alt="Typing SVG"/>
-</p>
-
 **Think Beyond. Building What's Next.**
-
-Aspiring AI Software Engineer passionate about building intelligent and scalable applications using Machine Learning, Deep Learning, Generative AI, Large Language Models, Agentic Workflows, and Backend Engineering.
-
 ---
 
 ## 👨‍💻 ABOUT ME
