@@ -109,7 +109,7 @@ Consistently strengthening Data Structures, Algorithms, and problem-solving skil
 
 ---
 
-##👋🏻 CONNECT WITH ME
+##👋🏻 **CONNECT WITH ME**
 
 <p align="left">
   <a href="https://www.linkedin.com/in/praveenkumar-r-740768305/">
@@ -128,7 +128,5 @@ Consistently strengthening Data Structures, Algorithms, and problem-solving skil
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:B3133B,50:450A20,100:050505&height=5&section=footer" width="100%" alt="Red Divider"/>
-
-<i>Building Intelligent Systems. Engineering What's Next.</i>
 
 </div>
