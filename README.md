@@ -129,6 +129,4 @@ Consistently strengthening Data Structures, Algorithms, and problem-solving skil
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00C8FF,50:075985,100:050B18&height=5&section=footer" width="100%" alt="Ocean Blue Divider"/>
 
-<i>Building Intelligent Systems. Engineering What's Next.</i>
-
 </div>
